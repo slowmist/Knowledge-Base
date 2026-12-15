@@ -79,6 +79,7 @@ Some open security audit reports of SlowMist.
 - [TronLink Wallet(Browser-Extension) Security Audit Report](https://github.com/slowmist/Knowledge-Base/tree/master/open-report-V2/blockchain-application/SlowMist%20Audit%20Report%20-%20TronLink-wallet(chrome-extension)_en-us.pdf)
 - [TronLink Wallet(iOS) Security Audit Report](https://github.com/slowmist/Knowledge-Base/tree/master/open-report-V2/blockchain-application/SlowMist%20Audit%20Report%20-%20TronLink-wallet(iOS)_en-us.pdf)
 - [Zecrey Wallet(Browser-Extension) Security Audit Report](https://github.com/slowmist/Knowledge-Base/tree/master/open-report-V2/blockchain-application/SlowMist%20Audit%20Report%20-%20zecrey-chrome-extension-wallet_en-us.pdf)
+- [Noir Wallet WASM Wallet SDK(Browser-Extension) Security Audit Report](https://github.com/slowmist/Knowledge-Base/blob/master/open-report-V2/blockchain-application/Noir%20Wallet%20WASM%20Wallet%20SDK%20-%20SlowMist%20Audit%20Report.pdf)
 
 ### Smart contract security audit open reports
 - [HiFiSwap Smart Contract Security Audit Report](https://github.com/slowmist/Knowledge-Base/blob/master/open-report-V2/smart-contract/HiFiSwap%20-%20SlowMist%20Audit%20Report.pdf)
